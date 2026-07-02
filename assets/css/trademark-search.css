@@ -1,0 +1,9 @@
+/* ================================================================
+   TRADEMARK SEARCH - Custom Styles
+   ================================================================ */
+
+/* Input focus styling */
+#search-query-input:focus {
+    border-color: var(--color-blue-500);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}

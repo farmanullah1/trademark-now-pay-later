@@ -1,0 +1,23 @@
+/* ================================================================
+   START FILING PAGE - Custom Styles
+   ================================================================ */
+
+/* Stepper active state (already in markup) */
+
+/* Class selection cards - selected state */
+.class-item.selected {
+    border-color: var(--color-blue-600);
+    background-color: rgba(239, 246, 255, 0.3);
+}
+.class-item.selected .check-box {
+    background-color: var(--color-blue-600);
+    border-color: var(--color-blue-600);
+    color: #ffffff;
+}
+
+/* Filing plan cards */
+.plan-card.active {
+    border-color: var(--color-blue-600);
+    background-color: rgba(239, 246, 255, 0.1);
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.2);
+}

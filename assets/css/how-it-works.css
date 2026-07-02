@@ -1,0 +1,17 @@
+/* ================================================================
+   HOW IT WORKS - Custom Styles
+   ================================================================ */
+
+/* Group hover effect for steps */
+.step-card .step-number {
+    transition: color 0.2s;
+}
+.step-card:hover .step-number {
+    color: rgba(37, 99, 235, 0.1);
+}
+
+/* Timeline badge */
+.timeline-badge {
+    background-color: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
